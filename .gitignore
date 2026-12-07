@@ -1,0 +1,9 @@
+# clanker-free zone
+.claude
+CLAUDE.md
+AGENTS.md
+agent*/
+*.local.md
+
+__pycache__/
+.venv/
